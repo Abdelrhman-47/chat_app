@@ -16,7 +16,9 @@ class CustomFormField extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return TextFormField(cursorColor: Colors.white,
+    return TextFormField(
+      cursorColor: Colors.white,
+      autovalidateMode: AutovalidateMode.onUserInteraction,
       controller: controller,
       obscureText: obscureText,
       style: const TextStyle(color: Colors.white), // لون الكتابة
@@ -28,10 +30,7 @@ class CustomFormField extends StatelessWidget {
         fillColor: const Color(0xFF204060), // الأزرق الغامق
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(4),
-          borderSide: const BorderSide(
-            color: Colors.white,
-            width: 1,
-          ),
+          borderSide: const BorderSide(color: Colors.white, width: 1),
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(4),
